@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "name": "R. Sharma",
+    "role": "BAT",
+    "team": "MI",
+    "rating": 90,
+    "tier": "Legend",
+    "stats": { "runs": 6480, "sr": 130 },
+    "photo": "/assets/players/rohit.png"
+  },
+  {
+    "id": 2,
+    "name": "V. Kohli",
+    "role": "BAT",
+    "team": "RCB",
+    "rating": 94,
+    "tier": "Legend",
+    "stats": { "runs": 7263, "sr": 129 },
+    "photo": "/assets/players/kohli.png"
+  },
+  {
+    "id": 3,
+    "name": "J. Bumrah",
+    "role": "BOWL",
+    "team": "MI",
+    "rating": 92,
+    "tier": "Epic",
+    "stats": { "wkts": 145, "eco": 7.4 },
+    "photo": "/assets/players/bumrah.png"
+  },
+  {
+    "id": 4,
+    "name": "S. Yadav",
+    "role": "BAT",
+    "team": "MI",
+    "rating": 88,
+    "tier": "Epic",
+    "stats": { "runs": 3400, "sr": 150 },
+    "photo": "/assets/players/sky.png"
+  },
+  {
+    "id": 5,
+    "name": "H. Pandya",
+    "role": "AR",
+    "team": "MI",
+    "rating": 86,
+    "tier": "Rare",
+    "stats": { "runs": 1963, "wkts": 53 },
+    "photo": "/assets/players/hardik.png"
+  },
+  {
+    "id": 6,
+    "name": "R. Jadeja",
+    "role": "AR",
+    "team": "CSK",
+    "rating": 87,
+    "tier": "Rare",
+    "stats": { "runs": 2692, "wkts": 152 },
+    "photo": "/assets/players/jaddu.png"
+  },
+  {
+    "id": 7,
+    "name": "I. Kishan",
+    "role": "WK",
+    "team": "MI",
+    "rating": 82,
+    "tier": "Common",
+    "stats": { "runs": 2296, "sr": 141 },
+    "photo": "/assets/players/kishan.png"
+  },
+  {
+    "id": 8,
+    "name": "Y. Chahal",
+    "role": "BOWL",
+    "team": "RR",
+    "rating": 85,
+    "tier": "Rare",
+    "stats": { "wkts": 187, "eco": 7.7 },
+    "photo": "/assets/players/chahal.png"
+  },
+  {
+    "id": 9,
+    "name": "S. Gill",
+    "role": "BAT",
+    "team": "GT",
+    "rating": 89,
+    "tier": "Epic",
+    "stats": { "runs": 2790, "sr": 135 },
+    "photo": "/assets/players/gill.png"
+  },
+  {
+    "id": 10,
+    "name": "R. Ashwin",
+    "role": "BOWL",
+    "team": "RR",
+    "rating": 84,
+    "tier": "Common",
+    "stats": { "wkts": 171, "eco": 7.5 },
+    "photo": "/assets/players/ashwin.png"
+  }
+]

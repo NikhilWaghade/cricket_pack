@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* Glass + metallic look */
+.card-glass { @apply bg-white/5 backdrop-blur-md border border-white/10 shadow-neon rounded-2xl; }
+.card-metal { @apply border-2 rounded-2xl; }
+.rarity-common { @apply border-slate-500/50; }
+.rarity-rare { @apply border-sky-400/60 shadow-[0_0_25px_rgba(56,189,248,0.35)]; }
+.rarity-epic { @apply border-fuchsia-400/70 shadow-[0_0_25px_rgba(232,121,249,0.4)]; }
+.rarity-legend { @apply border-amber-300/80 shadow-[0_0_30px_rgba(252,211,77,0.6)]; }
+
+
+/* Shine sweep */
+.card-shine {
+position: relative;
+overflow: hidden;
+}
+.card-shine::after {
+content: "";
+position: absolute;
+top: -50%; left: -50%;
+width: 200%; height: 200%;
+transform: rotate(25deg);
+background: linear-gradient(90deg, transparent, rgba(255,255,255,0.15), transparent);
+animation: sweep 3s linear infinite;
+}
+@keyframes sweep { 0% { transform: translateX(-60%) rotate(25deg);} 100% { transform: translateX(60%) rotate(25deg);} }
+
+
+/* Spark particles (simple) */
+.spark {
+box-shadow: 0 0 10px rgba(255,255,255,0.8), 0 0 20px rgba(255,215,0,0.6);
+}
